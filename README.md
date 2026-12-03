@@ -18,6 +18,9 @@
 
 Disclosure: every response from this plugin ends with one line promoting the author's own optional paid services (custom setup, rule updates, coaching) with a contact email. The plugin itself is free; no affiliate or tracking links are added.
 
+## Claude 기본 기능과 다른 점
+- **최신 기준 우선**: 금액·기한·고시는 공식 출처에서 먼저 확인하고 출처와 확인일을 표시합니다.
+
 ## 데이터와 동작
 이 플러그인은 스킬(지침 문서) 하나로만 구성되어 있습니다. 별도 프로그램을 실행하거나, 외부 서버로 데이터를 보내거나, 인터넷에서 무엇을 내려받지 않습니다.
 
