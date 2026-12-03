@@ -1,0 +1,23 @@
+{
+  "name": "ap-ad-compliance",
+  "displayName": "광고·표시 법규 검수",
+  "version": "0.1.0",
+  "description": "식품·건강기능식품·기능성표시식품·화장품·의료기기 상세페이지와 광고 문구의 법규 위반 위험을 문장별로 검수하고 대체 문구를 제안. Korean food/supplement/cosmetics ad compliance checker.",
+  "author": {
+    "name": "성훈",
+    "email": "hs_psh@naver.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "광고",
+    "상세페이지",
+    "식품표시광고법",
+    "건강기능식품",
+    "화장품",
+    "스마트스토어",
+    "셀러",
+    "korea",
+    "ad compliance",
+    "ecommerce"
+  ]
+}
